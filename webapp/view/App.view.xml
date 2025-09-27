@@ -1,0 +1,11 @@
+<mvc:View controllerName="com.logaligroup.practica01.controller.App"
+    displayBlock="true"
+    xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc">
+    <Button id="buton" text="{i18n>showHelloButtonText}" press=".onShowHello"></Button>
+    <Input id="_IDGenInput"  value="{/recipient/name}" description="Hello {/recipient/name}"
+        width="60%" valueLiveUpdate="true"
+    ></Input>
+
+
+
+</mvc:View>
