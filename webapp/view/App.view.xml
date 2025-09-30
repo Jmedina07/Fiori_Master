@@ -1,11 +1,21 @@
 <mvc:View controllerName="com.logaligroup.practica01.controller.App"
     displayBlock="true"
     xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc">
-    <Button id="buton" text="{i18n>showHelloButtonText}" press=".onShowHello"></Button>
-    <Input id="_IDGenInput"  value="{/recipient/name}" description="Hello {/recipient/name}"
-        width="60%" valueLiveUpdate="true"
-    ></Input>
-
-
+    <Shell id="idShell" >
+        <App id="idApp" >
+            <pages>
+                <Page id="idPage" title="{i18n>appTitle}" >
+                    <content>
+                        <Panel id="idPanel" headerText="{i18n>helloPanel}" class="sapUiResponsiveMargin" width="auto">
+                            <Button id="buton" text="{i18n>showHelloButtonText}" press=".onShowHello"
+                                class="sapUiSmallMarginEnd"/>
+                            <Input id="_IDGenInput"  value="{/recipient/name}" width="60%" valueLiveUpdate="true"/>
+                            <Text id="idText" text="Hello {/recipient/name}" class="sapUiSmallMargin boldElements sapthemeHighlight-asColor"></Text>
+                        </Panel>
+                    </content>
+                </Page>
+            </pages>
+        </App>
+    </Shell>
 
 </mvc:View>
