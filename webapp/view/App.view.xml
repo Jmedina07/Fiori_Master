@@ -5,13 +5,14 @@
         <App id="idApp" >
             <pages>
                 <Page id="idPage" title="{i18n>appTitle}" >
+                    <headerContent>
+                        <Button icon="sap-icon://action" id="dialogButton1" 
+                             press=".onOpenDialogHeader"
+                class="sapUiSmallMarginEnd"/> 
+                    </headerContent>
                     <content>
-                        <Panel id="idPanel" headerText="{i18n>helloPanel}" class="sapUiResponsiveMargin" width="auto">
-                            <Button id="buton" text="{i18n>showHelloButtonText}" press=".onShowHello"
-                                class="sapUiSmallMarginEnd"/>
-                            <Input id="_IDGenInput"  value="{/recipient/name}" width="60%" valueLiveUpdate="true"/>
-                            <Text id="idText" text="Hello {/recipient/name}" class="sapUiSmallMargin boldElements sapthemeHighlight-asColor"></Text>
-                        </Panel>
+                        <mvc:XMLView id="_IDGenXMLView" 
+                        viewName="com.logaligroup.practica01.view.HelloPanel"/>
                     </content>
                 </Page>
             </pages>
