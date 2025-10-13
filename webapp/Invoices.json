@@ -1,0 +1,36 @@
+{
+    "Invoices": [
+        {
+            "ProductName": "Chai",
+            "Quantity": 5,
+            "ExtendedPrice": 50.00,
+            "ShipperName": "Speedy Express",
+            "ShippedDate": "2025-09-15T00:00:00",
+            "Status": "A"
+        },
+        {
+            "ProductName": "Chang",
+            "Quantity": 12,
+            "ExtendedPrice": 228.00,
+            "ShipperName": "United Package",
+            "ShippedDate": "2025-09-16T00:00:00",
+            "Status": "B"
+        },
+        {
+            "ProductName": "Aniseed Syrup",
+            "Quantity": 2,
+            "ExtendedPrice": 20.00,
+            "ShipperName": "Federal Shipping",
+            "ShippedDate": "2025-09-17T00:00:00",
+            "Status": "C"
+        },
+        {
+            "ProductName": "Chef Anton's Cajun Seasoning",
+            "Quantity": 7,
+            "ExtendedPrice": 154.00,
+            "ShipperName": "Speedy Express",
+            "ShippedDate": "2025-09-18T00:00:00",
+            "Status": "A"
+        }
+    ]
+}

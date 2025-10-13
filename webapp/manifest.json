@@ -14,7 +14,16 @@
       "id": "@sap/generator-fiori:basic",
       "version": "1.18.7",
       "toolsId": "4e71809c-e9e3-46be-a863-814b7f8b738a"
-    }
+    },
+    "dataSources": {
+      "northwind_srv":{
+        "type": "OData",
+        "uri": "/v2/northwind/northwind.svc",
+        "settings": {
+          "odataVersion": "2.0"
+        }
+      }
+    }  
   },
   "sap.ui": {
     "technology": "UI5",
@@ -44,6 +53,22 @@
     "contentDensities": {
       "compact": true,
       "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "com.logaligroup.practica01.i18n.i18n"
+        }
+      },
+      "invoices":{
+        "type":"sap.ui.model.json.JSONModel",
+        "uri":"Invoices.json"
+      },
+      "northwind": {
+        "dataSource": "northwind_srv"
+
+      }      
     },
     "resources": {
       "css": [

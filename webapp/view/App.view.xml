@@ -11,8 +11,10 @@
                 class="sapUiSmallMarginEnd"/> 
                     </headerContent>
                     <content>
-                        <mvc:XMLView id="_IDGenXMLView" 
+                        <mvc:XMLView id="_IdViewHelloPanel" 
                         viewName="com.logaligroup.practica01.view.HelloPanel"/>
+                        <mvc:XMLView id="_IdViewInvoiceList" 
+                        viewName="com.logaligroup.practica01.view.InvoicesList"/>                        
                     </content>
                 </Page>
             </pages>
